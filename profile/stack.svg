@@ -1,0 +1,398 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="100%">
+  <defs>
+    <style>
+      .k  { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 9.5px; letter-spacing: 2.6px; fill: #C96442; }
+      .km { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 9.5px; letter-spacing: 1.2px; fill: #6E717A; }
+      .ser{ font-family: Palatino, 'Palatino Linotype', 'Book Antiqua', Georgia, serif; }
+      .san{ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #9A9DA5; }
+      .tl { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 8.2px; letter-spacing: 0.8px; fill: #8A8D95; }
+      .gl { fill: none; stroke: #D97757; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+      .gn { fill: #D97757; stroke: none; }
+      .gt { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-weight: 700; fill: #D97757; stroke: none; }
+    </style>
+    <linearGradient id="sbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A0B0D"/>
+      <stop offset="100%" stop-color="#111216"/>
+    </linearGradient>
+    <linearGradient id="scanv" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D97757" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#D97757" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#D97757" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="sgrid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#FFFFFF" stroke-opacity="0.022" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="800" rx="16" fill="url(#sbg)"/>
+  <rect width="1200" height="800" rx="16" fill="url(#sgrid)"/>
+  <rect x="0.5" y="0.5" width="1199" height="799" rx="15.5" fill="none" stroke="#23262C"/>
+
+  <!-- header -->
+  <text x="44" y="42" class="k">05 — ENGINEERING STACK</text>
+  <text x="1156" y="42" text-anchor="end" class="km">SPEC MATRIX · 34 TECHNOLOGIES · 5 LAYERS</text>
+  <text x="44" y="86" class="ser" font-size="30" font-weight="700" fill="#F5F4EF" letter-spacing="-0.7">The stack behind the spine.</text>
+  <text x="44" y="112" class="san" font-size="13">Every layer chosen for handover, not lock-in. Monochrome glyph set — drawn as vector, no badge dependencies.</text>
+  <line x1="44" y1="128" x2="1156" y2="128" stroke="#1E2127"/>
+
+  <!-- scanning highlight -->
+  <rect x="228" y="136" width="150" height="572" fill="url(#scanv)">
+    <animate attributeName="x" values="220;1150" dur="11s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- ============ LAYER 01 ============ -->
+  <text x="44" y="164" class="km">LAYER 01</text>
+  <text x="44" y="192" class="ser" font-size="15" font-weight="700" fill="#F5F4EF">Channels &amp; edge</text>
+  <text x="44" y="212" class="km">6 technologies</text>
+
+  <g transform="translate(228,146)">
+    <rect width="92" height="86" rx="10" fill="#121317" stroke="#272A32"/>
+    <g transform="translate(46,34)" class="gl">
+      <rect x="-13" y="-12" width="26" height="19" rx="6"/>
+      <path d="M-6 7 v7 l8 -7"/>
+      <circle cx="0" cy="-2.5" r="2" class="gn"/>
+    </g>
+    <circle cx="82" cy="10" r="2.6" fill="#2D7D5A"><animate attributeName="opacity" values="1;0.15;1" dur="1.9s" repeatCount="indefinite"/></circle>
+    <text x="46" y="71" text-anchor="middle" class="tl">WHATSAPP</text>
+  </g>
+
+  <g transform="translate(347,146)">
+    <rect width="92" height="86" rx="10" fill="#121317" stroke="#272A32"/>
+    <g transform="translate(46,34)" class="gl">
+      <circle cx="-6.5" cy="0" r="7"/>
+      <circle cx="6.5" cy="0" r="7"/>
+    </g>
+    <text x="46" y="71" text-anchor="middle" class="tl">META API</text>
+  </g>
+
+  <g transform="translate(466,146)">
+    <rect width="92" height="86" rx="10" fill="#1C1411" stroke="#D97757" stroke-width="1.3">
+      <animate attributeName="stroke-opacity" values="1;0.4;1" dur="3s" repeatCount="indefinite"/>
+    </rect>
+    <g transform="translate(46,34)" class="gl">
+      <path d="M0 -14 l11 4 v9 c0 8 -6 12 -11 14 c-5 -2 -11 -6 -11 -14 v-9 z"/>
+      <path d="M-4.5 0 l3 3 l6 -7"/>
+    </g>
+    <text x="46" y="71" text-anchor="middle" class="tl" fill="#D97757">HMAC</text>
+  </g>
+
+  <g transform="translate(585,146)">
+    <rect width="92" height="86" rx="10" fill="#121317" stroke="#272A32"/>
+    <g transform="translate(46,34)" class="gl">
+      <circle cx="-5" cy="-5" r="6"/>
+      <path d="M-1 0 l11 11 M4.6 5.6 l3.4 -3.4 M7.8 8.8 l3.4 -3.4"/>
+    </g>
+    <text x="46" y="71" text-anchor="middle" class="tl">OAUTH 2.0</text>
+  </g>
+
+  <g transform="translate(704,146)">
+    <rect width="92" height="86" rx="10" fill="#121317" stroke="#272A32"/>
+    <g transform="translate(46,34)" class="gl">
+      <circle cx="-10" cy="9" r="3.4"/>
+      <circle cx="10" cy="9" r="3.4"/>
+      <circle cx="0" cy="-11" r="3.4"/>
+      <path d="M-7.6 6.8 L-1.6 -7.8 M7.6 6.8 L1.6 -7.8 M-6.6 9 H6.6"/>
+    </g>
+    <text x="46" y="71" text-anchor="middle" class="tl">WEBHOOKS</text>
+  </g>
+
+  <g transform="translate(823,146)">
+    <rect width="92" height="86" rx="10" fill="#121317" stroke="#272A32"/>
+    <g transform="translate(46,34)" class="gl">
+      <path d="M-12 7 a12 12 0 1 1 24 0"/>
+      <path d="M0 7 l7 -8"/>
+      <circle cx="0" cy="7" r="2" class="gn"/>
+    </g>
+    <text x="46" y="71" text-anchor="middle" class="tl">RATE GUARD</text>
+  </g>
+
+  <line x1="44" y1="252" x2="1156" y2="252" stroke="#1B1E24"/>
+
+  <!-- ============ LAYER 02 ============ -->
+  <text x="44" y="282" class="km">LAYER 02</text>
+  <text x="44" y="310" class="ser" font-size="15" font-weight="700" fill="#F5F4EF">Application</text>
+  <text x="44" y="330" class="km">8 technologies</text>
+
+  <g transform="translate(228,264)">
+    <rect width="92" height="86" rx="10" fill="#121317" stroke="#272A32"/>
+    <g transform="translate(46,34)" class="gl">
+      <ellipse rx="13" ry="5"/>
+      <ellipse rx="13" ry="5" transform="rotate(60)"/>
+      <ellipse rx="13" ry="5" transform="rotate(120)"/>
+      <circle r="2.6" class="gn"/>
+    </g>
+    <text x="46" y="71" text-anchor="middle" class="tl">REACT</text>
+  </g>
+
+  <g transform="translate(347,264)">
+    <rect width="92" height="86" rx="10" fill="#121317" stroke="#272A32"/>
+    <g transform="translate(46,34)" class="gl">
+      <circle r="13"/>
+      <path d="M-4.5 -7.5 V7.5 M-4.5 -7.5 L5 8.5 M5 8.5 V-7.5"/>
+    </g>
+    <text x="46" y="71" text-anchor="middle" class="tl">NEXT.JS</text>
+  </g>
+
+  <g transform="translate(466,264)">
+    <rect width="92" height="86" rx="10" fill="#121317" stroke="#272A32"/>
+    <g transform="translate(46,34)" class="gl">
+      <path d="M0 -14 L12 -7 V7 L0 14 L-12 7 V-7 Z"/>
+      <circle r="3" class="gn"/>
+    </g>
+    <text x="46" y="71" text-anchor="middle" class="tl">NODE.JS</text>
+  </g>
+
+  <g transform="translate(585,264)">
+    <rect width="92" height="86" rx="10" fill="#121317" stroke="#272A32"/>
+    <g transform="translate(46,34)" class="gl">
+      <path d="M3 -14 L-8 2 H-1 L-3 14 L8 -2 H1 Z" class="gn"/>
+    </g>
+    <text x="46" y="71" text-anchor="middle" class="tl">FASTAPI</text>
+  </g>
+
+  <g transform="translate(704,264)">
+    <rect width="92" height="86" rx="10" fill="#121317" stroke="#272A32"/>
+    <g transform="translate(46,34)">
+      <text x="0" y="6" text-anchor="middle" class="gt" font-size="18">TS</text>
+    </g>
+    <text x="46" y="71" text-anchor="middle" class="tl">TYPESCRIPT</text>
+  </g>
+
+  <g transform="translate(823,264)">
+    <rect width="92" height="86" rx="10" fill="#121317" stroke="#272A32"/>
+    <g transform="translate(46,34)" class="gl">
+      <path d="M-13 -2 c4 -7 9 -7 13 0 c4 7 9 7 13 0" transform="translate(0,-7)"/>
+      <path d="M-13 -2 c4 -7 9 -7 13 0 c4 7 9 7 13 0" transform="translate(0,7)"/>
+    </g>
+    <text x="46" y="71" text-anchor="middle" class="tl">TAILWIND</text>
+  </g>
+
+  <g transform="translate(942,264)">
+    <rect width="92" height="86" rx="10" fill="#121317" stroke="#272A32"/>
+    <g transform="translate(46,34)" class="gl">
+      <rect x="-7" y="-14" width="14" height="28" rx="3.5"/>
+      <circle r="2.6" class="gn"/>
+    </g>
+    <text x="46" y="71" text-anchor="middle" class="tl">REACT NATIVE</text>
+  </g>
+
+  <g transform="translate(1061,264)">
+    <rect width="92" height="86" rx="10" fill="#121317" stroke="#272A32"/>
+    <g transform="translate(46,34)">
+      <circle r="13" class="gl"/>
+      <text x="0" y="5" text-anchor="middle" class="gt" font-size="14" font-family="Georgia, serif">W</text>
+    </g>
+    <text x="46" y="71" text-anchor="middle" class="tl">WORDPRESS</text>
+  </g>
+
+  <line x1="44" y1="370" x2="1156" y2="370" stroke="#1B1E24"/>
+
+  <!-- ============ LAYER 03 ============ -->
+  <text x="44" y="400" class="km">LAYER 03</text>
+  <text x="44" y="428" class="ser" font-size="15" font-weight="700" fill="#F5F4EF">Intelligence</text>
+  <text x="44" y="448" class="km">6 technologies</text>
+
+  <g transform="translate(228,382)">
+    <rect width="92" height="86" rx="10" fill="#121317" stroke="#272A32"/>
+    <g transform="translate(46,34)" class="gl">
+      <circle r="13"/>
+      <path d="M2 -8 L-5 1 H0 L-2 8 L5 -1 H0 Z" class="gn"/>
+    </g>
+    <text x="46" y="71" text-anchor="middle" class="tl">GROQ LLM</text>
+  </g>
+
+  <g transform="translate(347,382)">
+    <rect width="92" height="86" rx="10" fill="#121317" stroke="#272A32"/>
+    <g transform="translate(46,34)" class="gl">
+      <path d="M0 -13 L13 -7 L0 -1 L-13 -7 Z"/>
+      <path d="M-13 0 L0 6 L13 0"/>
+      <path d="M-13 7 L0 13 L13 7"/>
+    </g>
+    <text x="46" y="71" text-anchor="middle" class="tl">RETRIEVAL</text>
+  </g>
+
+  <g transform="translate(466,382)">
+    <rect width="92" height="86" rx="10" fill="#121317" stroke="#272A32"/>
+    <g transform="translate(46,34)" class="gl">
+      <path d="M-10 -4 V4 M-5 -10 V10 M0 -14 V14 M5 -8 V8 M10 -3 V3"/>
+    </g>
+    <text x="46" y="71" text-anchor="middle" class="tl">EDGE TTS</text>
+  </g>
+
+  <g transform="translate(585,382)">
+    <rect width="92" height="86" rx="10" fill="#121317" stroke="#272A32"/>
+    <g transform="translate(46,34)" class="gl">
+      <path d="M-13 -5 H-7 L1 -12 V12 L-7 5 H-13 Z"/>
+      <path d="M6 -6 c3 3 3 9 0 12"/>
+      <path d="M10 -10 c5 5 5 15 0 20"/>
+    </g>
+    <text x="46" y="71" text-anchor="middle" class="tl">WEB AUDIO</text>
+  </g>
+
+  <g transform="translate(704,382)">
+    <rect width="92" height="86" rx="10" fill="#121317" stroke="#272A32"/>
+    <g transform="translate(46,34)" class="gl">
+      <rect x="-13" y="-8" width="26" height="16" rx="3"/>
+      <path d="M-9 -3 H9 M-9 3 H4"/>
+      <circle cx="8" cy="3" r="1.6" class="gn"/>
+    </g>
+    <text x="46" y="71" text-anchor="middle" class="tl">AI LPR</text>
+  </g>
+
+  <g transform="translate(823,382)">
+    <rect width="92" height="86" rx="10" fill="#121317" stroke="#272A32"/>
+    <g transform="translate(46,34)" class="gn">
+      <circle cx="-9" cy="-9" r="2"/><circle cx="0" cy="-9" r="2"/><circle cx="9" cy="-9" r="2"/>
+      <circle cx="-9" cy="0" r="2"/><circle cx="0" cy="0" r="2"/><circle cx="9" cy="0" r="2"/>
+      <circle cx="-9" cy="9" r="2"/><circle cx="0" cy="9" r="2"/><circle cx="9" cy="9" r="2"/>
+    </g>
+    <text x="46" y="71" text-anchor="middle" class="tl">EMBEDDINGS</text>
+  </g>
+
+  <line x1="44" y1="488" x2="1156" y2="488" stroke="#1B1E24"/>
+
+  <!-- ============ LAYER 04 ============ -->
+  <text x="44" y="518" class="km">LAYER 04</text>
+  <text x="44" y="546" class="ser" font-size="15" font-weight="700" fill="#F5F4EF">Data &amp; delivery</text>
+  <text x="44" y="566" class="km">8 technologies</text>
+
+  <g transform="translate(228,500)">
+    <rect width="92" height="86" rx="10" fill="#121317" stroke="#272A32"/>
+    <g transform="translate(46,34)" class="gl">
+      <ellipse cx="0" cy="-9" rx="11" ry="4.2"/>
+      <path d="M-11 -9 V7 c0 3 22 3 22 0 V-9"/>
+      <path d="M-11 -1.5 c0 3 22 3 22 0"/>
+    </g>
+    <text x="46" y="71" text-anchor="middle" class="tl">SQL</text>
+  </g>
+
+  <g transform="translate(347,500)">
+    <rect width="92" height="86" rx="10" fill="#121317" stroke="#272A32"/>
+    <g transform="translate(46,34)" class="gl">
+      <rect x="-12" y="-10" width="24" height="20" rx="3"/>
+      <path d="M-12 -3 H12 M-4 -10 V10"/>
+    </g>
+    <text x="46" y="71" text-anchor="middle" class="tl">MYSQL</text>
+  </g>
+
+  <g transform="translate(466,500)">
+    <rect width="92" height="86" rx="10" fill="#121317" stroke="#272A32"/>
+    <g transform="translate(46,34)" class="gl">
+      <path d="M-9 -13 H3 L10 -6 V13 H-9 Z"/>
+      <path d="M3 -13 V-6 H10"/>
+    </g>
+    <text x="46" y="71" text-anchor="middle" class="tl">SQLITE</text>
+  </g>
+
+  <g transform="translate(585,500)">
+    <rect width="92" height="86" rx="10" fill="#121317" stroke="#272A32"/>
+    <g transform="translate(46,34)" class="gl">
+      <rect x="-12" y="-9" width="24" height="18" rx="4"/>
+      <circle cx="-5.5" cy="0" r="2" class="gn"/>
+      <path d="M0 -3 H7 M0 3 H4"/>
+    </g>
+    <text x="46" y="71" text-anchor="middle" class="tl">JWT</text>
+  </g>
+
+  <g transform="translate(704,500)">
+    <rect width="92" height="86" rx="10" fill="#121317" stroke="#272A32"/>
+    <g transform="translate(46,34)" class="gl">
+      <path d="M-10 -4 H10 M6 -8 L10 -4 L6 0"/>
+      <path d="M10 4 H-10 M-6 0 L-10 4 L-6 8"/>
+    </g>
+    <text x="46" y="71" text-anchor="middle" class="tl">WEBSOCKETS</text>
+  </g>
+
+  <g transform="translate(823,500)">
+    <rect width="92" height="86" rx="10" fill="#121317" stroke="#272A32"/>
+    <g transform="translate(46,34)" class="gl">
+      <path d="M0 -12 L13 11 H-13 Z"/>
+    </g>
+    <text x="46" y="71" text-anchor="middle" class="tl">VERCEL</text>
+  </g>
+
+  <g transform="translate(942,500)">
+    <rect width="92" height="86" rx="10" fill="#121317" stroke="#272A32"/>
+    <g transform="translate(46,34)" class="gl">
+      <path d="M0 -13 L13 0 L0 13 L-13 0 Z"/>
+      <path d="M-6 0 H6"/>
+    </g>
+    <text x="46" y="71" text-anchor="middle" class="tl">NETLIFY</text>
+  </g>
+
+  <g transform="translate(1061,500)">
+    <rect width="92" height="86" rx="10" fill="#121317" stroke="#272A32"/>
+    <g transform="translate(46,34)" class="gl">
+      <circle cx="-6" cy="-8" r="3"/>
+      <circle cx="-6" cy="9" r="3"/>
+      <circle cx="7" cy="-1" r="3"/>
+      <path d="M-6 -5 V6 M-6 1 C-2 -2 2 -1 4 -1"/>
+    </g>
+    <text x="46" y="71" text-anchor="middle" class="tl">GITHUB</text>
+  </g>
+
+  <line x1="44" y1="606" x2="1156" y2="606" stroke="#1B1E24"/>
+
+  <!-- ============ LAYER 05 ============ -->
+  <text x="44" y="636" class="km">LAYER 05</text>
+  <text x="44" y="664" class="ser" font-size="15" font-weight="700" fill="#F5F4EF">Tooling &amp; OS</text>
+  <text x="44" y="684" class="km">6 technologies</text>
+
+  <g transform="translate(228,618)">
+    <rect width="92" height="86" rx="10" fill="#121317" stroke="#272A32"/>
+    <g transform="translate(46,34)" class="gl">
+      <circle cx="-9" cy="-6" r="3.2"/>
+      <circle cx="-9" cy="7" r="3.2"/>
+      <circle cx="8" cy="0" r="3.2"/>
+      <path d="M-9 -2.8 V3.8 M-6 1 H4.8"/>
+    </g>
+    <text x="46" y="71" text-anchor="middle" class="tl">GIT</text>
+  </g>
+
+  <g transform="translate(347,618)">
+    <rect width="92" height="86" rx="10" fill="#121317" stroke="#272A32"/>
+    <g transform="translate(46,34)" class="gl">
+      <rect x="-13" y="-10" width="26" height="20" rx="4"/>
+      <path d="M-7 -3 L-3 0 L-7 3 M0 3 H7"/>
+    </g>
+    <text x="46" y="71" text-anchor="middle" class="tl">LINUX</text>
+  </g>
+
+  <g transform="translate(466,618)">
+    <rect width="92" height="86" rx="10" fill="#121317" stroke="#272A32"/>
+    <g transform="translate(46,34)">
+      <rect x="-12" y="-9" width="24" height="18" rx="3" class="gl"/>
+      <text x="0" y="4.5" text-anchor="middle" class="gt" font-size="11">npm</text>
+    </g>
+    <text x="46" y="71" text-anchor="middle" class="tl">NPM</text>
+  </g>
+
+  <g transform="translate(585,618)">
+    <rect width="92" height="86" rx="10" fill="#121317" stroke="#272A32"/>
+    <g transform="translate(46,34)" class="gl">
+      <path d="M-4 -8 L-12 0 L-4 8 M4 -8 L12 0 L4 8"/>
+    </g>
+    <text x="46" y="71" text-anchor="middle" class="tl">VS CODE</text>
+  </g>
+
+  <g transform="translate(704,618)">
+    <rect width="92" height="86" rx="10" fill="#121317" stroke="#272A32"/>
+    <g transform="translate(46,34)">
+      <text x="0" y="6" text-anchor="middle" class="gt" font-size="16">PY</text>
+    </g>
+    <text x="46" y="71" text-anchor="middle" class="tl">PYTHON</text>
+  </g>
+
+  <g transform="translate(823,618)">
+    <rect width="92" height="86" rx="10" fill="#121317" stroke="#272A32"/>
+    <g transform="translate(46,34)">
+      <text x="0" y="5.5" text-anchor="middle" class="gt" font-size="15">PHP</text>
+    </g>
+    <text x="46" y="71" text-anchor="middle" class="tl">PHP</text>
+  </g>
+
+  <!-- footer strip -->
+  <rect x="44" y="724" width="1112" height="44" rx="10" fill="#0D0E11" stroke="#21242A"/>
+  <text x="66" y="752" class="km">EVERY LAYER CHOSEN FOR HANDOVER, NOT LOCK-IN · MONOCHROME GLYPHS · ZERO BADGE DEPENDENCIES</text>
+  <text x="1134" y="752" text-anchor="end" class="km" fill="#C96442">MTS / SPEC MATRIX v2</text>
+</svg>
