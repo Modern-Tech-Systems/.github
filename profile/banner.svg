@@ -1,49 +1,44 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="100%">
   <defs>
     <style>
-      .k  { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10px; letter-spacing: 3.6px; fill: #C96442; }
-      .km { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 9.5px; letter-spacing: 1.4px; fill: #6E717A; }
+      .k  { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10px; letter-spacing: 3.6px; fill: #38BDF8; }
+      .km { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 9.5px; letter-spacing: 1.4px; fill: #7C93B3; }
       .ser{ font-family: Palatino, 'Palatino Linotype', 'Book Antiqua', Georgia, serif; }
-      .san{ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #A9ACB4; }
-      .pil{ font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10px; letter-spacing: 1.1px; fill: #CFCFD4; }
+      .san{ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #9FB3CC; }
+      .pil{ font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10px; letter-spacing: 1.1px; fill: #CFE0F5; }
     </style>
 
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#07080A"/>
-      <stop offset="55%" stop-color="#0D0E11"/>
-      <stop offset="100%" stop-color="#1C1310"/>
+      <stop offset="0%" stop-color="#04070E"/>
+      <stop offset="55%" stop-color="#07101E"/>
+      <stop offset="100%" stop-color="#0A1B34"/>
     </linearGradient>
-
     <radialGradient id="aur1" cx="28%" cy="18%" r="55%">
-      <stop offset="0%" stop-color="#D97757" stop-opacity="0.30"/>
-      <stop offset="100%" stop-color="#D97757" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="aur2" cx="76%" cy="88%" r="50%">
-      <stop offset="0%" stop-color="#C96442" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#C96442" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
     </radialGradient>
-
     <linearGradient id="scan" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#D97757" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#F5F4EF" stop-opacity="0.13"/>
-      <stop offset="100%" stop-color="#D97757" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#EAF2FC" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
     </linearGradient>
-
     <linearGradient id="shim" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#F5F4EF" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#EAF2FC" stop-opacity="0"/>
       <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.92"/>
-      <stop offset="100%" stop-color="#F5F4EF" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#EAF2FC" stop-opacity="0"/>
     </linearGradient>
-
     <linearGradient id="ruleL" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#D97757" stop-opacity="0"/>
-      <stop offset="100%" stop-color="#D97757" stop-opacity="0.75"/>
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.75"/>
     </linearGradient>
     <linearGradient id="ruleR" x1="100%" y1="0%" x2="0%" y2="0%">
-      <stop offset="0%" stop-color="#D97757" stop-opacity="0"/>
-      <stop offset="100%" stop-color="#D97757" stop-opacity="0.75"/>
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.75"/>
     </linearGradient>
-
     <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
       <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FFFFFF" stroke-opacity="0.026" stroke-width="1"/>
     </pattern>
@@ -51,11 +46,9 @@
       <circle cx="1" cy="1" r="0.55" fill="#FFFFFF" fill-opacity="0.035"/>
       <circle cx="4" cy="3" r="0.5" fill="#FFFFFF" fill-opacity="0.025"/>
     </pattern>
-
     <clipPath id="tclip">
       <text x="600" y="186" text-anchor="middle" class="ser" font-size="64" font-weight="700" letter-spacing="-1.8">Modern Tech Systems</text>
     </clipPath>
-
     <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
       <feGaussianBlur stdDeviation="4.5" result="b"/>
       <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
@@ -76,43 +69,37 @@
     <animate attributeName="opacity" values="0.55;1;0.55" dur="6.5s" repeatCount="indefinite"/>
   </ellipse>
 
-  <rect x="0.5" y="0.5" width="1199" height="359" rx="17.5" fill="none" stroke="#2A2623"/>
+  <rect x="0.5" y="0.5" width="1199" height="359" rx="17.5" fill="none" stroke="#1E3350"/>
 
-  <!-- sliding top accent -->
-  <rect x="260" y="0" width="680" height="3" fill="#D97757">
+  <rect x="260" y="0" width="680" height="3" fill="#38BDF8">
     <animate attributeName="x" values="170;330;170" dur="8s" repeatCount="indefinite"/>
     <animate attributeName="width" values="560;760;560" dur="8s" repeatCount="indefinite"/>
   </rect>
 
-  <!-- laser sweep -->
   <rect x="-240" y="0" width="230" height="360" fill="url(#scan)">
     <animate attributeName="x" values="-260;1260" dur="8.5s" repeatCount="indefinite"/>
   </rect>
 
-  <!-- left vertical editorial text -->
   <text transform="translate(28,300) rotate(-90)" class="km" letter-spacing="2.2">MODERN TECH SYSTEMS · SUKKUR, PK</text>
 
-  <!-- emblem + radar -->
   <g transform="translate(578,30)">
-    <circle cx="22" cy="22" r="27" fill="none" stroke="#D97757" stroke-width="1">
+    <circle cx="22" cy="22" r="27" fill="none" stroke="#38BDF8" stroke-width="1">
       <animate attributeName="r" values="27;56;56" dur="3.2s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="0.65;0;0" dur="3.2s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="22" cy="22" r="27" fill="none" stroke="#D97757" stroke-width="1">
+    <circle cx="22" cy="22" r="27" fill="none" stroke="#38BDF8" stroke-width="1">
       <animate attributeName="r" values="27;56;56" dur="3.2s" begin="1.6s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="0.65;0;0" dur="3.2s" begin="1.6s" repeatCount="indefinite"/>
     </circle>
-    <rect width="44" height="44" rx="11" fill="#121317" stroke="#D97757" stroke-width="1.4" filter="url(#glow)"/>
-    <text x="22" y="28" text-anchor="middle" class="ser" font-size="17" font-weight="700" fill="#F5F4EF">MTS</text>
+    <rect width="44" height="44" rx="11" fill="#0A1220" stroke="#38BDF8" stroke-width="1.4" filter="url(#glow)"/>
+    <text x="22" y="28" text-anchor="middle" class="ser" font-size="17" font-weight="700" fill="#EAF2FC">MTS</text>
   </g>
 
-  <!-- eyebrow with flanking hairlines -->
   <line x1="300" y1="114" x2="430" y2="114" stroke="url(#ruleL)"/>
   <line x1="770" y1="114" x2="900" y2="114" stroke="url(#ruleR)"/>
   <text x="600" y="118" text-anchor="middle" class="k">INDEPENDENT SOFTWARE STUDIO</text>
 
-  <!-- wordmark + shimmer -->
-  <text x="600" y="186" text-anchor="middle" class="ser" font-size="64" font-weight="700" fill="#F5F4EF" letter-spacing="-1.8">Modern Tech Systems</text>
+  <text x="600" y="186" text-anchor="middle" class="ser" font-size="64" font-weight="700" fill="#EAF2FC" letter-spacing="-1.8">Modern Tech Systems</text>
   <g clip-path="url(#tclip)">
     <rect x="-280" y="122" width="210" height="92" fill="url(#shim)" opacity="0.8">
       <animate attributeName="x" values="-280;1340" dur="6s" repeatCount="indefinite"/>
@@ -120,32 +107,29 @@
   </g>
 
   <text x="600" y="226" text-anchor="middle" class="san" font-size="16.5" letter-spacing="0.2">AI agents, auditable ledgers &amp; custom software for WhatsApp-native businesses.</text>
-
   <text x="600" y="262" text-anchor="middle" class="km" letter-spacing="2.4">7 SYSTEMS SHIPPED · 6,236 AYAHS · 8 RECITERS · 10+ INTERACTIONS</text>
 
-  <!-- status pills -->
   <g transform="translate(214,288)">
-    <rect x="0" y="0" width="196" height="30" rx="15" fill="#111216" stroke="#2B2E36"/>
-    <circle cx="17" cy="15" r="4" fill="#2D7D5A"><animate attributeName="opacity" values="1;0.2;1" dur="1.7s" repeatCount="indefinite"/></circle>
+    <rect x="0" y="0" width="196" height="30" rx="15" fill="#0B1426" stroke="#22385A"/>
+    <circle cx="17" cy="15" r="4" fill="#22C55E"><animate attributeName="opacity" values="1;0.2;1" dur="1.7s" repeatCount="indefinite"/></circle>
     <text x="30" y="18.5" class="pil">6 SYSTEMS IN PRODUCTION</text>
 
-    <rect x="208" y="0" width="142" height="30" rx="15" fill="#111216" stroke="#2B2E36"/>
+    <rect x="208" y="0" width="142" height="30" rx="15" fill="#0B1426" stroke="#22385A"/>
     <text x="279" y="18.5" text-anchor="middle" class="pil">HMAC SHA-256</text>
 
-    <rect x="362" y="0" width="222" height="30" rx="15" fill="#111216" stroke="#2B2E36"/>
+    <rect x="362" y="0" width="222" height="30" rx="15" fill="#0B1426" stroke="#22385A"/>
     <text x="473" y="18.5" text-anchor="middle" class="pil">NDA-FRIENDLY · SENIOR-LED</text>
 
-    <rect x="596" y="0" width="176" height="30" rx="15" fill="#D97757">
+    <rect x="596" y="0" width="176" height="30" rx="15" fill="#38BDF8">
       <animate attributeName="fill-opacity" values="0.9;1;0.9" dur="2.6s" repeatCount="indefinite"/>
     </rect>
-    <text x="684" y="18.5" text-anchor="middle" class="pil" fill="#0A0B0D" font-weight="700">SOURCE HANDOVER</text>
+    <text x="684" y="18.5" text-anchor="middle" class="pil" fill="#050810" font-weight="700">SOURCE HANDOVER</text>
   </g>
 
-  <!-- bottom rail -->
-  <g fill="#D97757" opacity="0.7">
+  <g fill="#38BDF8" opacity="0.7">
     <circle cx="48" cy="342" r="2"><animate attributeName="opacity" values="0.2;1;0.2" dur="2s" repeatCount="indefinite"/></circle>
     <circle cx="60" cy="342" r="2"><animate attributeName="opacity" values="0.2;1;0.2" dur="2s" begin="0.3s" repeatCount="indefinite"/></circle>
     <circle cx="72" cy="342" r="2"><animate attributeName="opacity" values="0.2;1;0.2" dur="2s" begin="0.6s" repeatCount="indefinite"/></circle>
   </g>
-  <text x="1152" y="345" text-anchor="end" class="km">EST. 2026 · CLAUDE-GRADE CRAFT</text>
+  <text x="1152" y="345" text-anchor="end" class="km">EST. 2026 · ENGINEERED FOR WHATSAPP</text>
 </svg>
