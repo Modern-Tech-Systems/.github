@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="100%">
+  <defs>
+    <linearGradient id="bg3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090A0C"/>
+      <stop offset="100%" stop-color="#141210"/>
+    </linearGradient>
+    <pattern id="grid3" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#FFFFFF" stroke-opacity="0.025" stroke-width="1"/>
+    </pattern>
+    <filter id="glow3" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <marker id="arrow3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D97757"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="420" rx="18" fill="url(#bg3)"/>
+  <rect width="1200" height="420" rx="18" fill="url(#grid3)"/>
+  <rect x="0.5" y="0.5" width="1199" height="419" rx="17.5" fill="none" stroke="#272A31"/>
+
+  <!-- Header -->
+  <text x="48" y="44" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#D97757" letter-spacing="3.5">THE SPINE — LIVE AGENT ARCHITECTURE</text>
+  <text x="1152" y="44" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#6E717A" letter-spacing="1.2">SIGNED AT THE EDGE · TYPED IN THE MIDDLE · HUMAN AT THE END</text>
+
+  <!-- Connecting Cables (with animated packets) -->
+  <!-- Cable 1: 228 -> 268 -->
+  <line x1="228" y1="168" x2="268" y2="168" stroke="#2F323A" stroke-width="2"/>
+  <circle r="4.5" fill="#D97757" filter="url(#glow3)">
+    <animateMotion dur="1.4s" repeatCount="indefinite" path="M 228 168 L 268 168"/>
+  </circle>
+
+  <!-- Cable 2: 456 -> 496 -->
+  <line x1="456" y1="168" x2="496" y2="168" stroke="#2F323A" stroke-width="2"/>
+  <circle r="4.5" fill="#F5F4EF" filter="url(#glow3)">
+    <animateMotion dur="1.4s" begin="0.3s" repeatCount="indefinite" path="M 456 168 L 496 168"/>
+  </circle>
+
+  <!-- Cable 3: 684 -> 724 -->
+  <line x1="684" y1="168" x2="724" y2="168" stroke="#2F323A" stroke-width="2"/>
+  <circle r="4.5" fill="#D97757" filter="url(#glow3)">
+    <animateMotion dur="1.4s" begin="0.6s" repeatCount="indefinite" path="M 684 168 L 724 168"/>
+  </circle>
+
+  <!-- Cable 4: 912 -> 952 -->
+  <line x1="912" y1="168" x2="952" y2="168" stroke="#2F323A" stroke-width="2"/>
+  <circle r="4.5" fill="#2D7D5A" filter="url(#glow3)">
+    <animateMotion dur="1.4s" begin="0.9s" repeatCount="indefinite" path="M 912 168 L 952 168"/>
+  </circle>
+
+  <!-- NODE 1 -->
+  <g>
+    <rect x="40" y="98" width="188" height="140" rx="13" fill="#131418" stroke="#292C34"/>
+    <text x="58" y="126" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#6E717A">01 · CHANNELS</text>
+    <text x="58" y="158" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="700" fill="#F5F4EF">WhatsApp · Web</text>
+    <text x="58" y="182" font-family="-apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" fill="#9A9CA3">Voice notes &amp; chat</text>
+    <text x="58" y="214" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#D97757">MULTI-CHANNEL</text>
+  </g>
+
+  <!-- NODE 2 (Highlighted HMAC with pulsing border) -->
+  <g>
+    <rect x="268" y="98" width="188" height="140" rx="13" fill="#1E1714">
+      <animate attributeName="stroke" values="#D97757;#FF9E7A;#D97757" dur="2.5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="268" y="98" width="188" height="140" rx="13" fill="none" stroke-width="1.6" stroke="#D97757"/>
+    <text x="286" y="126" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#D97757">02 · SIGNED EDGE</text>
+    <text x="286" y="158" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="700" fill="#F5F4EF">HMAC SHA-256</text>
+    <text x="286" y="182" font-family="-apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" fill="#D4D4D8">Verified webhooks</text>
+    <text x="286" y="214" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#D97757">ZERO UNSIGNED INPUT</text>
+  </g>
+
+  <!-- NODE 3 -->
+  <g>
+    <rect x="496" y="98" width="188" height="140" rx="13" fill="#131418" stroke="#292C34"/>
+    <text x="514" y="126" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#6E717A">03 · TYPED AGENT</text>
+    <text x="514" y="158" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="700" fill="#F5F4EF">State Machine</text>
+    <text x="514" y="182" font-family="-apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" fill="#9A9CA3">Retrieval · Groq · TTS</text>
+    <text x="514" y="214" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#D97757">DISCOVERY → QUALIFY</text>
+    <!-- tiny activity dots -->
+    <circle cx="652" cy="114" r="3" fill="#D97757">
+      <animate attributeName="opacity" values="0.2;1;0.2" dur="1.2s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- NODE 4 -->
+  <g>
+    <rect x="724" y="98" width="188" height="140" rx="13" fill="#131418" stroke="#292C34"/>
+    <text x="742" y="126" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#6E717A">04 · LEAD STORE</text>
+    <text x="742" y="158" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="700" fill="#F5F4EF">PII-free logs</text>
+    <text x="742" y="182" font-family="-apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" fill="#9A9CA3">Structured brief</text>
+    <text x="742" y="214" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#D97757">AUDITABLE STATE</text>
+  </g>
+
+  <!-- NODE 5 (Green handoff with pulse) -->
+  <g>
+    <circle cx="1056" cy="168" r="56" fill="none" stroke="#2D7D5A" stroke-width="1">
+      <animate attributeName="r" values="56;86;86" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.5;0;0" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <rect x="952" y="98" width="208" height="140" rx="13" fill="#101D17" stroke="#2D7D5A"/>
+    <text x="970" y="126" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#2D7D5A">05 · HANDOFF</text>
+    <text x="970" y="158" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="700" fill="#F5F4EF">Founder call</text>
+    <text x="970" y="182" font-family="-apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" fill="#D4D4D8">Human-in-the-loop</text>
+    <text x="970" y="214" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#2D7D5A">NO DEAD-END CHAT</text>
+  </g>
+
+  <!-- Live JSON Contract Bar -->
+  <rect x="40" y="276" width="1120" height="64" rx="12" fill="#0E0F12" stroke="#24272E"/>
+  <circle cx="64" cy="308" r="4" fill="#D97757">
+    <animate attributeName="opacity" values="1;0.2;1" dur="1.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="80" y="312" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#A1A5AD">
+    { &quot;channel&quot;: &quot;whatsapp&quot;, &quot;event&quot;: &quot;message&quot;, &quot;signature&quot;: &quot;sha256.verified&quot;, &quot;state&quot;: &quot;DISCOVERY&quot;, &quot;next&quot;: &quot;qualify&quot;, &quot;pii_logged&quot;: false }
+  </text>
+  <rect x="960" y="296" width="180" height="24" rx="12" fill="#1E1714" stroke="#D97757"/>
+  <text x="1050" y="312" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#D97757" font-weight="700">EDGE VERIFIED · LIVE</text>
+
+  <!-- Bottom metrics strip -->
+  <text x="48" y="386" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#6E717A">LATENCY-GUARDED · REPLAY-PROTECTED · TYPED CONTRACTS · 100% HANDOVER</text>
+  <text x="1152" y="386" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#D97757">MTS / SPINE v2</text>
+</svg>
