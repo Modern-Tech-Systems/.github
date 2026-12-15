@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%">
+  <defs>
+    <style>
+      .k  { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 9.5px; letter-spacing: 2.4px; fill: #38BDF8; }
+      .km { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 9.5px; letter-spacing: 1.3px; fill: #7C93B3; }
+      .ser{ font-family: Palatino, 'Palatino Linotype', 'Book Antiqua', Georgia, serif; }
+      .san{ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #9FB3CC; }
+      .mono{ font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+    <filter id="pg" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="300" rx="16" fill="#060A12"/>
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="15.5" fill="none" stroke="#1B2C47"/>
+  <text x="44" y="42" class="k">06 — PROCESS</text>
+  <text x="1156" y="42" text-anchor="end" class="km">DISCOVER → DESIGN → BUILD → HANDOVER</text>
+  <text x="44" y="82" class="ser" font-size="26" font-weight="700" fill="#EAF2FC">Small releases against the live business.</text>
+  <line x1="44" y1="100" x2="1156" y2="100" stroke="#16263F"/>
+
+  <line x1="318" y1="184" x2="338" y2="184" stroke="#1E3350" stroke-width="2"/>
+  <line x1="590" y1="184" x2="610" y2="184" stroke="#1E3350" stroke-width="2"/>
+  <line x1="862" y1="184" x2="882" y2="184" stroke="#1E3350" stroke-width="2"/>
+  <circle r="3" fill="#38BDF8" filter="url(#pg)"><animateMotion dur="1s" repeatCount="indefinite" path="M318 184 L338 184"/></circle>
+  <circle r="3" fill="#38BDF8" filter="url(#pg)"><animateMotion dur="1s" begin="0.33s" repeatCount="indefinite" path="M590 184 L610 184"/></circle>
+  <circle r="3" fill="#38BDF8" filter="url(#pg)"><animateMotion dur="1s" begin="0.66s" repeatCount="indefinite" path="M862 184 L882 184"/></circle>
+
+  <g transform="translate(66,118)">
+    <rect width="252" height="132" rx="12" fill="#0C1528" stroke="#1E3350"/>
+    <text x="20" y="30" class="mono" font-size="10" font-weight="700" fill="#38BDF8">01</text>
+    <text x="20" y="58" class="ser" font-size="18" font-weight="700" fill="#EAF2FC">Discover</text>
+    <text x="20" y="84" class="san" font-size="11.5">We map the workflow that hurts —</text>
+    <text x="20" y="102" class="san" font-size="11.5">not the one in the brief.</text>
+    <circle cx="228" cy="26" r="3" fill="#38BDF8"><animate attributeName="opacity" values="0.2;1;0.2" dur="1.8s" repeatCount="indefinite"/></circle>
+  </g>
+  <g transform="translate(338,118)">
+    <rect width="252" height="132" rx="12" fill="#0C1528" stroke="#1E3350"/>
+    <text x="20" y="30" class="mono" font-size="10" font-weight="700" fill="#38BDF8">02</text>
+    <text x="20" y="58" class="ser" font-size="18" font-weight="700" fill="#EAF2FC">Design</text>
+    <text x="20" y="84" class="san" font-size="11.5">States first. Screens second.</text>
+    <text x="20" y="102" class="san" font-size="11.5">Reconcile before code.</text>
+    <circle cx="228" cy="26" r="3" fill="#38BDF8"><animate attributeName="opacity" values="0.2;1;0.2" dur="1.8s" begin="0.45s" repeatCount="indefinite"/></circle>
+  </g>
+  <g transform="translate(610,118)">
+    <rect width="252" height="132" rx="12" fill="#0C1528" stroke="#1E3350"/>
+    <text x="20" y="30" class="mono" font-size="10" font-weight="700" fill="#38BDF8">03</text>
+    <text x="20" y="58" class="ser" font-size="18" font-weight="700" fill="#EAF2FC">Build</text>
+    <text x="20" y="84" class="san" font-size="11.5">Small releases against the</text>
+    <text x="20" y="102" class="san" font-size="11.5">live business, tested as we go.</text>
+    <circle cx="228" cy="26" r="3" fill="#38BDF8"><animate attributeName="opacity" values="0.2;1;0.2" dur="1.8s" begin="0.9s" repeatCount="indefinite"/></circle>
+  </g>
+  <g transform="translate(882,118)">
+    <rect width="252" height="132" rx="12" fill="#0C1528" stroke="#1E3350"/>
+    <text x="20" y="30" class="mono" font-size="10" font-weight="700" fill="#38BDF8">04</text>
+    <text x="20" y="58" class="ser" font-size="18" font-weight="700" fill="#EAF2FC">Handover</text>
+    <text x="20" y="84" class="san" font-size="11.5">Documentation, admin training,</text>
+    <text x="20" y="102" class="san" font-size="11.5">a system your team can run.</text>
+    <circle cx="228" cy="26" r="3" fill="#38BDF8"><animate attributeName="opacity" values="0.2;1;0.2" dur="1.8s" begin="1.35s" repeatCount="indefinite"/></circle>
+  </g>
+  <text x="44" y="280" class="km">NO ACCOUNT MANAGERS · NO TEMPLATED DECKS · DIRECT FOUNDER ACCESS · HONEST SCOPE</text>
+  <text x="1156" y="280" text-anchor="end" class="km" fill="#38BDF8">MTS / PROCESS v1</text>
+</svg>
