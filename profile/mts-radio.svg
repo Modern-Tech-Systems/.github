@@ -1,0 +1,79 @@
+// mts-radio.js — one audio engine behind every product that plays something.
+export function createRadio({ mount, playlist = "default", theme = "classic", tracks = [] }) {
+  const root = typeof mount === "string" ? document.querySelector(mount) : mount;
+  if (!root) throw new Error(`mts-radio: mount not found: ${mount}`);
+
+  const audio = new Audio();
+  audio.preload = "metadata";
+  const listeners = new Map();
+  const queue = Array.isArray(tracks) ? tracks : [];
+  let index = 0;
+  let playing = false;
+
+  const emit = (event, payload) => {
+    (listeners.get(event) || []).forEach((fn) => fn(payload));
+  };
+
+  const current = () => queue[index];
+
+  function load(i = index) {
+    if (!queue.length) return;
+    index = (i + queue.length) % queue.length;
+    const t = current();
+    audio.src = t.src;
+    root.dataset.track = t.title;
+    root.dataset.artist = t.artist || "";
+    root.dataset.theme = theme;
+    emit("trackchange", t);
+  }
+
+  function play() {
+    if (!queue.length) return Promise.resolve();
+    if (!audio.src) load(index);
+    playing = true;
+    emit("ready", { playlist, theme });
+    return audio.play().catch((err) => emit("error", err));
+  }
+
+  function pause() {
+    playing = false;
+    audio.pause();
+  }
+
+  function next() {
+    load(index + 1);
+    if (playing) audio.play();
+  }
+
+  function prev() {
+    load(index - 1);
+    if (playing) audio.play();
+  }
+
+  function seek(seconds) {
+    audio.currentTime = seconds;
+    emit("seek", seconds);
+  }
+
+  audio.addEventListener("ended", next);
+  if (queue.length) load(0);
+
+  return {
+    play,
+    pause,
+    next,
+    prev,
+    seek,
+    on(event, fn) {
+      if (!listeners.has(event)) listeners.set(event, []);
+      listeners.get(event).push(fn);
+      return () => {
+        const arr = listeners.get(event);
+        arr.splice(arr.indexOf(fn), 1);
+      };
+    },
+    get state() {
+      return { playing, index, track: current(), theme, playlist };
+    },
+  };
+}
