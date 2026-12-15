@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="100%">
+  <defs>
+    <style>
+      .k  { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 9.5px; letter-spacing: 3.4px; fill: #C96442; }
+      .q  { font-family: Palatino, 'Palatino Linotype', 'Book Antiqua', Georgia, serif; font-style: italic; fill: #F0EFEA; }
+      .a  { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 9.5px; letter-spacing: 1.8px; fill: #6E717A; }
+    </style>
+    <radialGradient id="tglow" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#D97757" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#D97757" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="240" rx="16" fill="#0B0C0E"/>
+  <rect width="1200" height="240" rx="16" fill="url(#tglow)">
+    <animate attributeName="opacity" values="0.6;1;0.6" dur="6s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="0.5" y="0.5" width="1199" height="239" rx="15.5" fill="none" stroke="#23262C"/>
+
+  <text x="600" y="56" text-anchor="middle" class="k">THE ONE THESIS</text>
+
+  <text x="600" y="118" text-anchor="middle" class="q" font-size="34" letter-spacing="-0.2">A business should never lose a conversation,</text>
+  <text x="600" y="162" text-anchor="middle" class="q" font-size="34" letter-spacing="-0.2">an order, or a number.</text>
+
+  <line x1="520" y1="186" x2="680" y2="186" stroke="#2E3138"/>
+  <polygon points="600,180 606,186 600,192 594,186" fill="#D97757"/>
+
+  <text x="600" y="214" text-anchor="middle" class="a">MODERN TECH SYSTEMS · ENGINEERING DOCTRINE</text>
+</svg>
