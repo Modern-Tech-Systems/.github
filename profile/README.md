@@ -127,14 +127,3 @@ mts-radio
 ├── presentation      dial · album art · marquee · theme tokens
 ├── integrations      share sheet · deep links · analytics hooks
 └── contracts         ready · trackchange · seek · error
-
-import { createRadio } from "./mts-radio";
-
-const radio = createRadio({
-  mount: "#player",
-  playlist: "quetta-rangeen",
-  theme: "classic",   // swap the skin, keep the engine
-});
-
-radio.play();
-radio.on("trackchange", (track) => updateNowPlaying(track));
