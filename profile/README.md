@@ -1,207 +1,206 @@
 <div align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Modern Tech Systems" />
-</div>
+
+<img src="https://avatars.githubusercontent.com/u/369273020?v=4" width="72" height="72" alt="Modern Tech Systems" />
+
+# Modern Tech Systems
+
+*AI agents, ledgers & custom software for WhatsApp-native businesses.*
+
+<sub>Independent software studio · Sukkur, Pakistan · shipping across Pakistan, the Gulf & beyond</sub>
 
 <br />
 
-<div align="center">
-  <a href="https://8g4xcu35wd.apps.bot-hosting.cloud"><img alt="Website" src="https://img.shields.io/badge/Website-moderntechsystems-1C1D21?style=flat-square&labelColor=D97757&logo=googlechrome&logoColor=0C0D0F" /></a>
-  &nbsp;
-  <a href="https://wa.me/923192925034"><img alt="WhatsApp" src="https://img.shields.io/badge/WhatsApp-%2B92_319_2925034-1C1D21?style=flat-square&labelColor=2D7D5A&logo=whatsapp&logoColor=F5F4EF" /></a>
-  &nbsp;
-  <a href="mailto:team.mtsystems@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-team.mtsystems-1C1D21?style=flat-square&labelColor=D97757&logo=gmail&logoColor=0C0D0F" /></a>
+<a href="https://8g4xcu35wd.apps.bot-hosting.cloud"><img alt="Website" src="https://img.shields.io/badge/website-C96442?style=flat-square&labelColor=1C1917" /></a>
+<a href="https://wa.me/923192925034"><img alt="WhatsApp" src="https://img.shields.io/badge/whatsapp-%2B92_319_2925034-292524?style=flat-square&labelColor=1C1917&logo=whatsapp&logoColor=F5F4EF" /></a>
+<a href="mailto:team.mtsystems@gmail.com"><img alt="Email" src="https://img.shields.io/badge/email-team.mtsystems-292524?style=flat-square&labelColor=1C1917&logo=gmail&logoColor=F5F4EF" /></a>
+
 </div>
 
-<br />
+> **One thesis.** A business should never lose a conversation, an order, or a number.
 
 <div align="center">
-  <a href="#what-we-build"><img src="https://img.shields.io/badge/01-Build-1C1D21?style=flat-square&labelColor=D97757" /></a>&nbsp;
-  <a href="#selected-work"><img src="https://img.shields.io/badge/02-Work-1C1D21?style=flat-square&labelColor=D97757" /></a>&nbsp;
-  <a href="#the-spine"><img src="https://img.shields.io/badge/03-Architecture-1C1D21?style=flat-square&labelColor=D97757" /></a>&nbsp;
-  <a href="#the-module"><img src="https://img.shields.io/badge/04-Module-1C1D21?style=flat-square&labelColor=D97757" /></a>&nbsp;
-  <a href="#stack"><img src="https://img.shields.io/badge/05-Stack-1C1D21?style=flat-square&labelColor=D97757" /></a>&nbsp;
-  <a href="#process"><img src="https://img.shields.io/badge/06-Process-1C1D21?style=flat-square&labelColor=D97757" /></a>&nbsp;
-  <a href="#contact"><img src="https://img.shields.io/badge/07-Contact-1C1D21?style=flat-square&labelColor=D97757" /></a>
+<sub><b>6</b> systems live &nbsp;·&nbsp; <b>114</b> surahs shipped &nbsp;·&nbsp; <b>6,236</b> ayahs &nbsp;·&nbsp; <b>8</b> reciters &nbsp;·&nbsp; <b>4</b> room types &nbsp;·&nbsp; <b>10+</b> interactions in one page</sub>
 </div>
 
----
+## Featured work
 
-> **One thesis —** A business should never lose a conversation, an order, or a rupee.  
-> Every system below is an engineered answer to that problem.
+<img src="https://8g4xcu35wd.apps.bot-hosting.cloud/images/work/as-lubricants-dashboard.jpg" width="100%" alt="A.S. Lubricants distribution dashboard" />
 
----
+### A.S. Lubricants — Distribution ERP
 
-## At a glance
+<kbd>LIVE</kbd> <sub>client · 2026</sub>
 
-<table width="100%">
-  <tr>
-    <td width="25%" align="center" valign="top">
-      <sub><b>LIVE IN PRODUCTION</b></sub>
-      <h2>06</h2>
-      <sub>6 systems shipped &amp; supported</sub>
-    </td>
-    <td width="25%" align="center" valign="top">
-      <sub><b>QURAN ENGINE</b></sub>
-      <h2>6,236</h2>
-      <sub>Ayahs · 114 Surahs · 8 Reciters</sub>
-    </td>
-    <td width="25%" align="center" valign="top">
-      <sub><b>FIELD &amp; CLOUD</b></sub>
-      <h2>2025–26</h2>
-      <sub>Telecom NOC + SaaS delivery</sub>
-    </td>
-    <td width="25%" align="center" valign="top">
-      <sub><b>OWNERSHIP</b></sub>
-      <h2>100%</h2>
-      <sub>Source &amp; admin handover · NDA</sub>
-    </td>
-  </tr>
-</table>
+A live distributor runs on numbers that must agree. We replaced spreadsheet workflows with one auditable system — inventory, customer ledgers, billing and WhatsApp receipts — in daily production use, under active support.
 
----
+<sub><b>Scope</b> inventory · ledgers · billing · receipts &nbsp;&nbsp; <b>Stack</b> SQL · WhatsApp Cloud API</sub>
 
-<a name="what-we-build"></a>
-## What we build
+[Open live system →](https://aslubricants.alwaysdata.net/login) <sub>· login required</sub>
 
-<table width="100%">
-  <tr>
-    <td width="33%" valign="top">
-      <sub><b>01 · CAPABILITY</b></sub>
-      <h3>AI Sales Agents</h3>
-      <p>Agents that answer, qualify and hand over — on WhatsApp and the web, in Roman Urdu, English or Urdu voice. Every reply is grounded, typed and logged.</p>
-      <sub><code>WhatsApp Cloud API · Voice · Retrieval</code></sub>
-    </td>
-    <td width="33%" valign="top">
-      <sub><b>02 · CAPABILITY</b></sub>
-      <h3>Ledgers &amp; Operations</h3>
-      <p>Inventory, customer balances, billing and receipts built around how a business actually moves stock — numbers that reconcile to the rupee.</p>
-      <sub><code>SQL · Billing · Reconciliation · ERP</code></sub>
-    </td>
-    <td width="33%" valign="top">
-      <sub><b>03 · CAPABILITY</b></sub>
-      <h3>Custom Products</h3>
-      <p>Web, mobile and AI products with real craft: hotel systems, Quran readers, interactive experiences, reusable UI modules.</p>
-      <sub><code>Next.js · React Native · FastAPI</code></sub>
-    </td>
-  </tr>
-</table>
+<img src="https://pcechotel.com/wp-content/uploads/2017/12/DSC08020-scaled-e1780402050264.jpg" width="100%" alt="Pakistan Club Inn interior" />
 
----
+### PCE C Hotel — Pakistan Club Inn
 
-<a name="selected-work"></a>
-## Selected work
+<kbd>LIVE</kbd> <sub>client · 2026</sub>
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <p><img alt="Live" src="https://img.shields.io/badge/LIVE-2D7D5A?style=flat-square&labelColor=141517" /> &nbsp;<sub><b>CLIENT · 2026</b></sub></p>
-      <h3>A.S. Lubricants — Distribution ERP</h3>
-      <p>A live distributor runs on numbers that must agree. We replaced spreadsheet workflows with one auditable system: inventory, customer ledgers, billing and WhatsApp receipts — in daily production use, under active support.</p>
-      <sub><b>IMPACT</b> &nbsp;Daily production · Auditable ledger<br /><b>STACK</b> &nbsp;SQL · WhatsApp Cloud API · custom ERP</sub>
-      <br /><br />
-      <a href="https://aslubricants.alwaysdata.net/login"><b>Open live system →</b></a> &nbsp;<sub>login required</sub>
-    </td>
-    <td width="50%" valign="top">
-      <p><img alt="Live" src="https://img.shields.io/badge/LIVE-2D7D5A?style=flat-square&labelColor=141517" /> &nbsp;<sub><b>CLIENT · 2026</b></sub></p>
-      <h3>PCE C Hotel — Pakistan Club Inn</h3>
-      <p>An executive-class hotel in Sukkur. Room catalogue with nightly rates, gallery, restaurant and wedding-venue pages — and a booking flow that lands straight in the front desk's WhatsApp. The team edits rooms and rates themselves, no developer needed.</p>
-      <sub><b>IMPACT</b> &nbsp;WhatsApp booking · Self-service CMS<br /><b>STACK</b> &nbsp;WordPress · custom theme · deep links</sub>
-      <br /><br />
-      <a href="https://pcechotel.com/"><b>Visit pcechotel.com →</b></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <p><img alt="Live" src="https://img.shields.io/badge/LIVE-2D7D5A?style=flat-square&labelColor=141517" /> &nbsp;<sub><b>PRODUCT · 2026</b></sub></p>
-      <h3>Rah-e-Hidayat — Digital Quran</h3>
-      <p>All <b>114 surahs</b> and <b>6,236 ayahs</b> with Uthmani Arabic plus Urdu, Roman Urdu and English — word-by-word highlighting, ayah-synchronised recitation across 8 reciters, and an AI Q&amp;A that answers <i>only</i> with citations from the Quran and Sahih Bukhari &amp; Muslim.</p>
-      <sub><b>IMPACT</b> &nbsp;3 translations · 30 juz · citation-only AI<br /><b>STACK</b> &nbsp;Next.js · Vercel · retrieval-grounded AI</sub>
-      <br /><br />
-      <a href="https://rah-e-hidayat.vercel.app/"><b>Read it live →</b></a>
-    </td>
-    <td width="50%" valign="top">
-      <p><img alt="Live" src="https://img.shields.io/badge/LIVE-2D7D5A?style=flat-square&labelColor=141517" /> &nbsp;<sub><b>PRODUCT · 2026</b></sub></p>
-      <h3>MTS Sales OS — AI Sales Consultant</h3>
-      <p>A multi-channel sales consultant live on WhatsApp and the web. Qualifies FYP, project and business leads, sends demos, handles voice notes, and hands a structured brief to a founder call instead of a dead-end chat.</p>
-      <sub><b>IMPACT</b> &nbsp;Voice notes · Demo delivery · Lead handoff<br /><b>STACK</b> &nbsp;Node.js · Groq · Edge TTS · signed webhooks</sub>
-      <br /><br />
-      <a href="https://8g4xcu35wd.apps.bot-hosting.cloud/demos/retail.html"><b>Talk to the agent →</b></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <p><img alt="Live" src="https://img.shields.io/badge/LIVE-2D7D5A?style=flat-square&labelColor=141517" /> &nbsp;<sub><b>EXPERIENCE · 2026</b></sub></p>
-      <h3>Quetta Rangeen Hotel — Classic Radio</h3>
-      <p>A 2D retro radio that plays Pakistani classics: dial, album art, playlist, share, and the chai ritual — with the now-playing state kept honest. It is also the reference build for our reusable radio module.</p>
-      <sub><b>IMPACT</b> &nbsp;Playlist engine · Urdu UI · Reusable module<br /><b>STACK</b> &nbsp;Vanilla JS · Tailwind · HTML5 Audio</sub>
-      <br /><br />
-      <a href="https://quetta-hotel.vercel.app/"><b>Tune in →</b></a>
-    </td>
-    <td width="50%" valign="top">
-      <p><img alt="Live" src="https://img.shields.io/badge/LIVE-2D7D5A?style=flat-square&labelColor=141517" /> &nbsp;<sub><b>EXPERIENCE · 2026</b></sub></p>
-      <h3>Happy Birthday — Interactive Keepsake</h3>
-      <p>Not a template card. A wax-seal unlock, music box, heartbeat counter, typed letter, invisible-ink P.S., "open when" envelopes, a starlight jar of twelve reasons, sky lanterns, mic-powered candle blow-out and a scratch-to-reveal pass — all configurable and exportable per person.</p>
-      <sub><b>IMPACT</b> &nbsp;10+ interactions · Device mic · Canvas scratch<br /><b>STACK</b> &nbsp;React · Tailwind · Web Audio · Netlify</sub>
-      <br /><br />
-      <a href="https://happy-birthday-wishh.netlify.app"><b>Open the surprise →</b></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <p><img alt="Prototype" src="https://img.shields.io/badge/PROTOTYPE-6B6B6B?style=flat-square&labelColor=141517" /> &nbsp;<sub><b>FYP · 2026</b></sub></p>
-      <h3>Rabta — Vehicle Communication</h3>
-      <p>Let someone reach a vehicle owner without handing their number to every plate scanner on the road. React Native app with QR pairing, best-effort plate recognition, WebSocket chat and JWT sessions.</p>
-      <sub><b>SCOPE</b> &nbsp;QR pairing · AI LPR · realtime chat<br /><b>STACK</b> &nbsp;React Native · FastAPI · WebSockets · JWT</sub>
-      <br /><br />
-      <a href="https://8g4xcu35wd.apps.bot-hosting.cloud/work.html#rabta"><b>Read case study →</b></a> &nbsp;<sub>OCR accuracy not yet measured</sub>
-    </td>
-    <td width="50%" valign="top">
-      <p><img alt="Field" src="https://img.shields.io/badge/FIELD-6B6B6B?style=flat-square&labelColor=141517" /> &nbsp;<sub><b>2025 — 2026</b></sub></p>
-      <h3>Telecom &amp; ISP Operations</h3>
-      <p>Site audits, preventive maintenance and network operations: the Deodar project at Jazz Head Office, Sukkur, plus Click2Net router, CPE and live-link support. This is where we learned what "production" actually costs — and why every system above is built to be handed over.</p>
-      <sub><b>SCOPE</b> &nbsp;Site audit · PM schedules · NOC · CPE<br /><b>ORG</b> &nbsp;Hitech Networks · Click2Net</sub>
-      <br /><br />
-      <a href="https://8g4xcu35wd.apps.bot-hosting.cloud/work.html"><b>All projects →</b></a>
-    </td>
-  </tr>
-</table>
+An executive-class hotel in Sukkur. Room catalogue with nightly rates across four room types, gallery, restaurant and wedding-venue pages — and a booking flow that lands straight in the front desk's WhatsApp. The team edits rooms and rates themselves.
 
-<sub><b>On our repositories:</b> client systems live in <b>private repositories under NDA</b>. Public components, internal tooling and prototypes are published here as they mature.</sub>
+<sub><b>Scope</b> rooms · rates · gallery · WhatsApp booking &nbsp;&nbsp; <b>Stack</b> WordPress · custom theme</sub>
 
----
+[Visit pcechotel.com →](https://pcechotel.com/)
 
-<a name="the-spine"></a>
-## The spine — Agent Architecture
+<img src="https://8g4xcu35wd.apps.bot-hosting.cloud/images/work/rabta-dashboard.png" width="100%" alt="Rabta vehicle communication dashboard" />
 
-Every agent we ship follows the same architecture. Signed at the edge, typed in the middle, human at the end.
+### Rabta — Vehicle Communication
+
+<kbd>PROTOTYPE</kbd> <sub>FYP · 2026</sub>
+
+Let someone reach a vehicle owner without handing their number to every plate scanner on the road. React Native app with QR pairing, best-effort plate recognition, WebSocket chat and JWT sessions.
+
+<sub><b>Scope</b> QR pairing · AI LPR · realtime chat &nbsp;&nbsp; <b>Stack</b> React Native · FastAPI · WebSockets · JWT</sub>
+
+[Read case study →](https://8g4xcu35wd.apps.bot-hosting.cloud/work.html#rabta) <sub>· OCR accuracy not yet measured</sub>
+
+## Also shipped
+
+### Rah-e-Hidayat — Digital Quran
+
+<kbd>LIVE</kbd> <sub>product · 2026</sub>
+
+All **114 surahs** and **6,236 ayahs** with Uthmani Arabic plus Urdu, Roman Urdu and English — word-by-word highlighting, ayah-synchronised recitation across **8 reciters**, and an AI Q&A that answers *only* with citations from the Quran and Sahih Bukhari & Muslim. Bookmarks, notes, hifz mode, 30 juz navigation.
+
+<sub><b>Scope</b> 3 translations · AI Q&amp;A · khatmah planner &nbsp;&nbsp; <b>Stack</b> Next.js · Vercel · retrieval-grounded AI</sub>
+
+[Read it live →](https://rah-e-hidayat.vercel.app/)
+
+### MTS Sales OS — AI Sales Consultant
+
+<kbd>LIVE</kbd> <sub>product · 2026</sub>
+
+A multi-channel sales consultant live on WhatsApp and the web. Qualifies FYP, project and business leads, sends demos, handles Roman-Urdu and English voice notes, and hands a structured brief to a founder call instead of a dead-end chat.
+
+<sub><b>Scope</b> qualification · demo delivery · voice · handover &nbsp;&nbsp; <b>Stack</b> Node.js · Groq · Edge TTS · signed webhooks</sub>
+
+[Talk to the agent →](https://8g4xcu35wd.apps.bot-hosting.cloud/demos/retail.html)
+
+### Quetta Rangeen Hotel — Classic Radio
+
+<kbd>LIVE</kbd> <sub>experience · 2026</sub>
+
+A 2D retro radio that plays Pakistani classics: dial, album art, playlist, share, and the chai ritual — with the now-playing state kept honest. It is also the reference build for our reusable radio module, below.
+
+<sub><b>Scope</b> playlist engine · now-playing state · share · Urdu UI &nbsp;&nbsp; <b>Stack</b> Vanilla JS · Tailwind · HTML5 Audio</sub>
+
+[Tune in →](https://quetta-hotel.vercel.app/)
+
+### Happy Birthday — Interactive Keepsake
+
+<kbd>LIVE</kbd> <sub>experience · 2026</sub>
+
+Not a template card. A wax-seal unlock, music box, heartbeat counter, typed letter, invisible-ink P.S., "open when" envelopes, a starlight jar of twelve reasons, sky lanterns, mic-powered candle blow-out and a scratch-to-reveal pass — all configurable and exportable per person.
+
+<sub><b>Scope</b> 10+ interactions · device mic · canvas scratch · config export &nbsp;&nbsp; <b>Stack</b> React · Tailwind · Web Audio · Netlify</sub>
+
+[Open the surprise →](https://happy-birthday-wishh.netlify.app)
+
+<sub>Before MTS: telecom & ISP operations — Jazz Head Office (Deodar project) and Click2Net network support.</sub>
+
+## The module
+
+The Quetta radio was not a one-off page — we pulled the player out into a module we drop into any project. Same engine, different skin and playlist.
+
+```
+mts-radio
+├── playlist engine   queue · shuffle · repeat · resume position
+├── transport         play · pause · seek · next · prev
+├── presentation      dial · album art · marquee · theme tokens
+├── integrations      share sheet · deep links · analytics hooks
+└── contracts         ready · trackchange · seek · error
+```
+
+```js
+import { createRadio } from "./mts-radio";
+
+const radio = createRadio({
+  mount: "#player",
+  playlist: "quetta-rangeen",
+  theme: "classic",   // swap the skin, keep the engine
+});
+
+radio.play();
+radio.on("trackchange", (track) => updateNowPlaying(track));
+```
+
+## The spine
+
+Every agent we ship follows the same architecture — signed at the edge, typed in the middle, human at the end.
 
 ```mermaid
 flowchart LR
-    subgraph EDGE["1 · EDGE & CHANNELS"]
-        A["WhatsApp · Web · Voice"]
-        B["HMAC SHA-256<br/>Signed Webhook"]
-    end
+  A["WhatsApp · Web · Voice"] --> B["Signed webhook"]
+  B --> C["Typed agent"]
+  C --> D["Lead store"]
+  D --> E["Human handoff"]
+  classDef w fill:#1C1917,stroke:#C96442,stroke-width:1.5px,color:#F5F4EF
+  class A,B,C,D,E w
+```
 
-    subgraph CORE["2 · TYPED AGENT RUNTIME"]
-        C["State Machine<br/>DISCOVERY → QUALIFY → DEMO"]
-        D["Retrieval Grounded LLM<br/>Groq · Edge TTS"]
-    end
+```json
+{
+  "channel": "whatsapp",
+  "event": "message",
+  "signature": "sha256.verified",
+  "state": "DISCOVERY",
+  "next": "qualify"
+}
+```
 
-    subgraph DATA["3 · STORE & HANDOFF"]
-        E["Lead Store<br/>PII-free logs"]
-        F["Founder Handoff<br/>Structured Brief"]
-    end
+<sub>No unsigned payload reaches the model. No model output reaches a customer without a state that allows it.</sub>
 
-    A -->|POST payload| B
-    B -->|verified only| C
-    C <--> D
-    C --> E
-    E --> F
+## Stack
 
-    classDef paper fill:#16171B,stroke:#2E3038,color:#F5F4EF
-    classDef clay fill:#D97757,stroke:#F5F4EF,color:#0C0D0F
-    classDef green fill:#1E2E27,stroke:#2D7D5A,color:#D4D4D8
+**Channels** &nbsp; <img alt="WhatsApp Cloud API" src="https://img.shields.io/badge/WhatsApp_Cloud_API-292524?style=flat-square&logo=whatsapp&logoColor=F5F4EF" /> <img alt="Meta Business" src="https://img.shields.io/badge/Meta_Business-292524?style=flat-square&logo=meta&logoColor=F5F4EF" /> <img alt="HMAC" src="https://img.shields.io/badge/HMAC_SHA--256-C96442?style=flat-square" />
 
-    class A,C,D,E paper
-    class B clay
-    class F green
+**Build** &nbsp; <img alt="Node.js" src="https://img.shields.io/badge/Node.js-292524?style=flat-square&logo=nodedotjs&logoColor=F5F4EF" /> <img alt="Next.js" src="https://img.shields.io/badge/Next.js-292524?style=flat-square&logo=nextdotjs&logoColor=F5F4EF" /> <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-292524?style=flat-square&logo=fastapi&logoColor=F5F4EF" /> <img alt="React" src="https://img.shields.io/badge/React-292524?style=flat-square&logo=react&logoColor=F5F4EF" /> <img alt="React Native" src="https://img.shields.io/badge/React_Native-292524?style=flat-square&logo=react&logoColor=F5F4EF" />
+
+**Intelligence** &nbsp; <img alt="Groq" src="https://img.shields.io/badge/Groq_LLM-292524?style=flat-square" /> <img alt="Edge TTS" src="https://img.shields.io/badge/Edge_TTS-292524?style=flat-square" /> <img alt="Retrieval" src="https://img.shields.io/badge/Retrieval_Grounded-C96442?style=flat-square" />
+
+**Ship** &nbsp; <img alt="SQL" src="https://img.shields.io/badge/SQL-292524?style=flat-square" /> <img alt="WordPress" src="https://img.shields.io/badge/WordPress-292524?style=flat-square&logo=wordpress&logoColor=F5F4EF" /> <img alt="Vercel" src="https://img.shields.io/badge/Vercel-292524?style=flat-square&logo=vercel&logoColor=F5F4EF" /> <img alt="Netlify" src="https://img.shields.io/badge/Netlify-292524?style=flat-square&logo=netlify&logoColor=F5F4EF" />
+
+## Process
+
+1. **Discover** — we map the workflow that hurts, not the one in the brief. One founder, one call, real questions.
+2. **Design** — data model and states first, screens second. If the ledger does not reconcile on paper, it will not reconcile in code.
+3. **Build** — small releases against the live business, with the people who will use it testing as we go.
+4. **Handover** — documentation, admin training, and a system your team can run without us on retainer.
+
+## Trust
+
+**Security** — signed webhooks, secrets in environment only, PII-free logs. Verification happens before a single model token is spent.
+
+**Reliability** — typed state machines, retries with intent, and an automatic handoff to a human whenever confidence drops.
+
+**Ownership** — clear documentation and a handover your team can actually run. Systems should not depend on us staying.
+
+---
+
+<div align="center">
+
+### Have a system to build?
+
+<sub>Tell us what is slowing the business down. We reply with a point of view — not a brochure.</sub>
+
+<br />
+
+<a href="https://wa.me/923192925034"><img alt="Book a call" src="https://img.shields.io/badge/Book_a_15--min_call-C96442?style=flat-square&labelColor=1C1917&logo=whatsapp&logoColor=F5F4EF" /></a>
+<a href="https://8g4xcu35wd.apps.bot-hosting.cloud/work.html"><img alt="All projects" src="https://img.shields.io/badge/All_projects-292524?style=flat-square&labelColor=1C1917" /></a>
+<a href="https://sumairali.dev/"><img alt="Portfolio" src="https://img.shields.io/badge/Founder_portfolio-292524?style=flat-square&labelColor=1C1917" /></a>
+
+<br /><br />
+
+<sub><b>NDA-friendly</b> · <b>Senior-led</b> · <b>Human-in-the-loop</b></sub>
+
+<sub>© 2026 Modern Tech Systems · Sukkur, Pakistan · team.mtsystems@gmail.com</sub>
+
+<sub><i>Software should feel like an advantage — not a cost centre.</i></sub>
+
+</div>
